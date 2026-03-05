@@ -8,6 +8,8 @@ body {
 }
 .container {
     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 .header,
 .footer {
@@ -20,8 +22,9 @@ body {
     background: #444;
     color: white;
     padding: 15px;
-
+    display: flex;
     gap: 15px;
+    justify-content: center;
 }
 .nav a {
     color: white;
@@ -31,16 +34,21 @@ body {
 .main {
     padding: 20px;
     gap: 20px;
+    display: flex;
+    flex: 1;
+    
 }
 .sidebar {
     background: #f4f4f4;
     padding: 20px;
     width: 25%;
+    
 }
 .content {
     background: #ddd;
     padding: 20px;
     gap: 20px;
+    flex: 1;
 }
 .section {
     background: white;
@@ -50,12 +58,15 @@ body {
 .card-container {
     gap: 15px;
     width: 100%;
+    display: flex;
+    justify-content: space-between;
 }
 .card {
     background: white;
     padding: 15px;
     box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
     text-align: center;
+    flex-basis: 100%;
 }
 .footer {
     margin-top: 20px;
